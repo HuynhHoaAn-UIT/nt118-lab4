@@ -1,228 +1,173 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    tools:context=".MainActivity">
+    android:padding="8dp">
+
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="2">
+        android:layout_weight="1">
+
         <ImageView
             android:id="@+id/iv_uit_logo"
             android:layout_width="@dimen/image_base"
             android:layout_height="@dimen/image_base"
             android:layout_gravity="center"
             android:scaleType="fitCenter"
-            android:src="@drawable/uit_logo"/>
+            android:src="@drawable/uit_logo" />
     </FrameLayout>
-    <LinearLayout
-        android:layout_marginTop="@dimen/margin_basex2"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-                    android:weightSum="2">
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="@string/from_xml"
-            android:gravity="center"
-            android:textStyle="bold"
-            android:layout_marginRight="@dimen/margin_base"/>
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="@string/from_code"
-            android:textStyle="bold"
-            android:gravity="center"
-            android:layout_marginRight="@dimen/margin_base"/>
-    </LinearLayout>
+
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="5"
+        android:layout_weight="2"
         android:fillViewport="true">
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical">
-            <LinearLayout
-                android:layout_marginTop="@dimen/margin_base"
+            <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                    android:weightSum="2">
+                android:gravity="center"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="@string/from_xml"
+                android:textStyle="bold" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
                 <Button
                     android:id="@+id/btn_fade_in_xml"
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
+                    android:layout_height="48dp"
                     android:layout_weight="1"
-                    android:text="@string/fade_in"
-                    android:gravity="center"
-                    android:layout_marginRight="@dimen/margin_base"/>
-                <Button
-                    android:id="@+id/btn_fade_in_code"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/fade_in"
-                    android:gravity="center"
-                    android:layout_marginRight="@dimen/margin_base"/>
-            </LinearLayout>
-            <LinearLayout
-                android:layout_marginTop="@dimen/margin_base"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                    android:weightSum="2">
+                    android:layout_marginHorizontal="2dp"
+                    android:text="@string/fade_in" />
                 <Button
                     android:id="@+id/btn_fade_out_xml"
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
+                    android:layout_height="48dp"
                     android:layout_weight="1"
-                    android:text="@string/fade_out"
-                    android:gravity="center"
-                    android:layout_marginRight="@dimen/margin_base"/>
-                <Button
-                    android:id="@+id/btn_fade_out_code"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/fade_out"
-                    android:gravity="center"
-                    android:layout_marginRight="@dimen/margin_base"/>
+                    android:layout_marginHorizontal="2dp"
+                    android:text="@string/fade_out" />
             </LinearLayout>
+
             <LinearLayout
-                android:layout_marginTop="@dimen/margin_base"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                    android:weightSum="2">
+                android:orientation="horizontal">
                 <Button
                     android:id="@+id/btn_blink_xml"
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
+                    android:layout_height="48dp"
                     android:layout_weight="1"
-                    android:text="@string/blink"
-                    android:gravity="center"
-                    android:layout_marginRight="@dimen/margin_base"/>
-                <Button
-                    android:id="@+id/btn_blink_code"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/blink"
-                    android:gravity="center"
-                    android:layout_marginRight="@dimen/margin_base"/>
-            </LinearLayout>
-            <LinearLayout
-                android:layout_marginTop="@dimen/margin_base"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                    android:weightSum="2">
-                <Button
-                    android:id="@+id/btn_zoom_in_xml"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/zoom_in"
-                    android:gravity="center"
-                    android:layout_marginRight="@dimen/margin_base"/>
-            </LinearLayout>
-            <LinearLayout
-                android:layout_marginTop="@dimen/margin_base"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                    android:weightSum="2">
-                <Button
-                    android:id="@+id/btn_zoom_out_xml"
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:text="@string/zoom_out"
-                    android:gravity="center"
-                    android:layout_marginRight="@dimen/margin_base"/>
-            </LinearLayout>
-            <LinearLayout
-                android:layout_marginTop="@dimen/margin_base"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                    android:weightSum="2">
+                    android:layout_marginHorizontal="2dp"
+                    android:text="@string/blink" />
                 <Button
                     android:id="@+id/btn_rotate_xml"
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
+                    android:layout_height="48dp"
                     android:layout_weight="1"
-                    android:text="@string/rotate"
-                    android:gravity="center"
-                    android:layout_marginRight="@dimen/margin_base"/>
+                    android:layout_marginHorizontal="2dp"
+                    android:text="@string/rotate" />
             </LinearLayout>
+
             <LinearLayout
-                android:layout_marginTop="@dimen/margin_base"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                    android:weightSum="2">
+                android:orientation="horizontal">
+                <Button
+                    android:id="@+id/btn_zoom_in_xml"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="2dp"
+                    android:text="@string/zoom_in" />
+                <Button
+                    android:id="@+id/btn_zoom_out_xml"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="2dp"
+                    android:text="@string/zoom_out" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
                 <Button
                     android:id="@+id/btn_move_xml"
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
+                    android:layout_height="48dp"
                     android:layout_weight="1"
-                    android:text="@string/move"
-                    android:gravity="center"
-                    android:layout_marginRight="@dimen/margin_base"/>
-            </LinearLayout>
-            <LinearLayout
-                android:layout_marginTop="@dimen/margin_base"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                    android:weightSum="2">
+                    android:layout_marginHorizontal="2dp"
+                    android:text="@string/move" />
                 <Button
                     android:id="@+id/btn_slide_up_xml"
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
+                    android:layout_height="48dp"
                     android:layout_weight="1"
-                    android:text="@string/slide_up"
-                    android:gravity="center"
-                    android:layout_marginRight="@dimen/margin_base"/>
+                    android:layout_marginHorizontal="2dp"
+                    android:text="@string/slide_up" />
             </LinearLayout>
+
             <LinearLayout
-                android:layout_marginTop="@dimen/margin_base"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                    android:weightSum="2">
+                android:orientation="horizontal">
                 <Button
                     android:id="@+id/btn_bounce_xml"
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
+                    android:layout_height="48dp"
                     android:layout_weight="1"
-                    android:text="@string/bounce"
-                    android:gravity="center"
-                    android:layout_marginRight="@dimen/margin_base"/>
-            </LinearLayout>
-            <LinearLayout
-                android:layout_marginTop="@dimen/margin_base"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal"
-                    android:weightSum="2">
+                    android:layout_marginHorizontal="2dp"
+                    android:text="@string/bounce" />
                 <Button
                     android:id="@+id/btn_combine_xml"
                     android:layout_width="0dp"
-                    android:layout_height="wrap_content"
+                    android:layout_height="48dp"
                     android:layout_weight="1"
-                    android:text="@string/combine"
-                    android:gravity="center"
-                    android:layout_marginRight="@dimen/margin_base"/>
+                    android:layout_marginHorizontal="2dp"
+                    android:text="@string/combine" />
+            </LinearLayout>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="@string/from_code"
+                android:textStyle="bold" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <Button
+                    android:id="@+id/btn_fade_in_code"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="2dp"
+                    android:text="@string/fade_in" />
+                <Button
+                    android:id="@+id/btn_fade_out_code"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="2dp"
+                    android:text="@string/fade_out" />
+                <Button
+                    android:id="@+id/btn_blink_code"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:layout_marginHorizontal="2dp"
+                    android:text="@string/blink" />
             </LinearLayout>
         </LinearLayout>
     </ScrollView>
